@@ -65,7 +65,7 @@ CEH-certified cybersecurity professional with internship experience and hands-on
 ### 04. OWASP Top 10 – 2025
 - Web application security vulnerabilities.
 - OWASP Top 10 concepts, testing, and remediation.
-- [View Repository](https://github.com/balaswamyaleti943-boop/OWASP-Top-10-2025)
+- [View Repository](https://github.com/balaswamyaleti943-boop/OWASP-TOP-10)
 
 ---
 
@@ -80,8 +80,8 @@ CEH-certified cybersecurity professional with internship experience and hands-on
 
 ## Education
 
-**Bachelor of Technology(B.Tech) – Computer Science and Cybersecurity(CSC)**                                                  
-   MallaReddy Engineering College and Management Sciences | 2020–2024
+**Bachelor of Technology(B.Tech) – Computer Science and Cybersecurity(CSC)**                                                 
+    MallaReddy Engineering College and Management Sciences | 2020–2024
 
 
 
