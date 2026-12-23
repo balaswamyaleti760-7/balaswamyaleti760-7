@@ -81,7 +81,7 @@ CEH-certified cybersecurity professional with internship experience and hands-on
 ## Education
 
 **Bachelor of Technology(B.Tech) – Computer Science and Cybersecurity(CSC)**                                                 
-    MallaReddy Engineering College and Management Sciences | 2020–2024
+   Malla Reddy Engineering College and Management Sciences | 2020–2024
 
 
 
