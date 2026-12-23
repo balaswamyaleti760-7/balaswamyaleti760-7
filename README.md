@@ -91,7 +91,7 @@ CEH-certified cybersecurity professional with internship experience and hands-on
 
 - **Email:** [balaswamyaleti943@gmail.com](balaswamyaleti943@gmail.com)
 - **LinkedIn:** [Balaswamy-aleti](https://www.linkedin.com/in/balaswamy-aleti-94127a227/) 
-- **GitHub:** [balaswamyaleti](https://github.com/balaswamyaleti943-boop)
+- **GitHub:** [balaswamyaleti](https://github.com/balaswamyaleti760-7)
 
 ---
 
