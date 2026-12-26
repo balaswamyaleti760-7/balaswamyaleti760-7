@@ -50,8 +50,7 @@ CEH-certified cybersecurity professional with internship experience and hands-on
 - Linux privilege escalation and technical security writeups.
 - [View Repository](https://github.com/balaswamyaleti943-boop/CTF-writeups)
   
-### 02. SOC Write-ups
-
+### 02. SOC-Home-Lab 
 - Security event analysis and SOC investigation exercises.
 - SIEM monitoring, log analysis, and alert investigation.
 - [View Repository](https://github.com/balaswamyaleti943-boop/SOC-Writeups)
