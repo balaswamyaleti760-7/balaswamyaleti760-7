@@ -2,7 +2,7 @@
 
 # Balaswamy Aleti
 
-### Cyber Security Analyst | SOC Operations | Vulnerability Assessment & Penetration Testing
+### Cyber Security Analyst | SOC Analyst L1 | Junior VAPT Analyst | CEH Certified
 
 📍Hyderabad, India
 
