@@ -2,7 +2,7 @@
 
 # Balaswamy Aleti
 
-### Cybersecurity Analyst | SOC Operations | Vulnerability Assessment & Penetration Testing
+### Cyber Security Analyst | SOC Operations | Vulnerability Assessment & Penetration Testing
 
 📍Hyderabad, India
 
