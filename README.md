@@ -50,12 +50,12 @@ CEH-certified cybersecurity professional with internship experience and hands-on
 - Linux privilege escalation and technical security writeups.
 - [View Repository](https://github.com/balaswamyaleti943-boop/CTF-writeups)
   
-### 02. SOC-Home Lab 
+### 02. SOC Monitoring Lab
 - Security event analysis and SOC investigation exercises.
 - SIEM monitoring, log analysis, and alert investigation.
 - [View Repository](https://github.com/balaswamyaleti943-boop/SOC-Writeups)
 
-### 03. Active Directory Security
+### 03. Active Directory Home Lab
 
 - Active Directory concepts, domain users, and groups.
 - LDAP, Kerberos, NTLM, Group Policy, and security assessment.
