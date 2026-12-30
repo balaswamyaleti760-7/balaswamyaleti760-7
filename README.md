@@ -34,7 +34,7 @@ CEH-certified cybersecurity professional with internship experience and hands-on
 
 ## Professional Experience
 
-**Cybersecurity Intern | Hacker School**                                                                                    
+**Cybersecurity Intern | Cartel Software Pvt. Ltd.**                                                                                    
 18 May 2026 – 9 November 2026
 
 - Gained practical exposure to cybersecurity fundamentals and security operations.
