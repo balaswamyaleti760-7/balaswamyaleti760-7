@@ -2,7 +2,7 @@
 
 # Balaswamy Aleti
 
-### CYBER SECURITY ANALYST | SOC ANALYST L1 | VAPT ANALYST | JUNIOR PENETRATION TESTER | CEH CERTIFIED
+### Cybersecurity Professional | SOC Analyst | VAPT Analyst | Certified Ethical Hacker
 
 📍Hyderabad, India
 
